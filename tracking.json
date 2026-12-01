@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T08:20:28.117363Z",
+  "actualizado": "2026-12-01T08:30:30.843095Z",
   "barcos": {
     "9168635": {
       "estado": "en_route",
@@ -32,7 +32,7 @@
       "error": null,
       "imo": "9143207",
       "nombre": "BOW FLORA",
-      "ultimo_fetch": "2026-12-01T04:30:30.795763Z"
+      "ultimo_fetch": "2026-12-01T08:30:30.843095Z"
     }
   }
 }

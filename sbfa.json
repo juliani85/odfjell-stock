@@ -3293,10 +3293,32 @@
         {
           "solPart": "2424",
           "cto": "otus2606 flor 160",
-          "mercaderia": "butilo",
-          "receptor": "disal",
+          "mercaderia": "BUTYL ACRYLATE",
+          "receptor": "DISAL",
           "kgDeclarados": 140000,
           "tkDestino": "24-67",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2442",
+          "cto": "OTUS2606FLOR1603",
+          "mercaderia": "BUTYL ACRYLATE",
+          "receptor": "CRILEN",
+          "kgDeclarados": 140000,
+          "tkDestino": "24-67",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2425",
+          "cto": "",
+          "mercaderia": "",
+          "receptor": "",
+          "kgDeclarados": null,
+          "tkDestino": "",
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
@@ -3304,8 +3326,8 @@
       ],
       "dap": [],
       "exportaciones": [],
-      "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-11-27T15:16:22.504Z"
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-01T11:41:56.420Z"
     }
   ]
 }

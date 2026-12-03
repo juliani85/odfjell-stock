@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T17:10:28.044450Z",
+  "actualizado": "2026-12-03T17:20:31.646427Z",
   "barcos": {
     "9168635": {
       "estado": "en_route",
@@ -12,7 +12,7 @@
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-03T13:10:34.372797Z"
+      "ultimo_fetch": "2026-12-03T17:20:31.646427Z"
     },
     "STOLT NIKE": {
       "imo": null,

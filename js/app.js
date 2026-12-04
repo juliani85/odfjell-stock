@@ -1056,7 +1056,7 @@ const GH = {
             if (!res) return null;
             this.shaVistas = res.sha;
             const c = this._parseTexto(res) || {};
-            return { vistas: c.vistas || [], sim: c.sim || {} };
+            return { vistas: c.vistas || [], sim: c.sim || {}, terminadosVistos: c.terminadosVistos || [] };
         } catch (e) {
             console.warn('[GH cargarVistas]', e.message || e);
             return null;
@@ -1064,26 +1064,47 @@ const GH = {
     },
 
     guardarVistas(vistas, sim) {
-        this._pendienteVistas = { vistas, sim };
+        this._encolarVistas({ vistas, sim });
+    },
+
+    guardarTerminadosVistos(ids) {
+        this._encolarVistas({ terminadosVistos: ids });
+    },
+
+    _encolarVistas(parcial) {
+        this._pendienteVistas = { ...(this._pendienteVistas || {}), ...parcial };
         if (this._timerVistas) clearTimeout(this._timerVistas);
         this._timerVistas = setTimeout(() => this._enviarVistas(), 1500);
     },
 
+    // Merge-on-write: vistas.json lo escriben la viewer (vistas + SIM) y los admins
+    // (despachos terminados ya abiertos). Se une con lo remoto para no pisarse.
     async _enviarVistas() {
         if (!this._pendienteVistas || this._enviandoVistas) return;
         this._enviandoVistas = true;
-        const { vistas, sim } = this._pendienteVistas;
+        const pend = this._pendienteVistas;
+        const unir = (a, b) => Array.from(new Set([...(a || []), ...(b || [])]));
+        const limiteTerminados = Date.now() - 90 * 864e5;
+        let reintentar = false;
 
         try {
             const res = await this._ghLeer(this.fileVistas);
             this.shaVistas = res ? res.sha : null;
+            const remoto = this._parseTexto(res) || {};
 
-            const datos = { vistas, sim, actualizado: new Date().toISOString() };
+            const datos = {
+                vistas: unir(remoto.vistas, pend.vistas),
+                sim: { ...(remoto.sim || {}), ...(pend.sim || {}) },
+                terminadosVistos: unir(remoto.terminadosVistos, pend.terminadosVistos).filter(id => id >= limiteTerminados),
+                actualizado: new Date().toISOString(),
+            };
             const out = await this._ghEscribir(this.fileVistas, JSON.stringify(datos), this.shaVistas, `Actualizar vistas ${new Date().toISOString().slice(0, 16)}`);
-            if (!out.ok) throw new Error(`proxy ${out.status}${out.detalle}`);
-            if (out.nuevoSha) this.shaVistas = out.nuevoSha;
-            if (this._pendienteVistas && this._pendienteVistas.vistas === vistas && this._pendienteVistas.sim === sim) {
-                this._pendienteVistas = null;
+            if (out.status === 409 || out.status === 422) {
+                reintentar = true;
+            } else {
+                if (!out.ok) throw new Error(`proxy ${out.status}${out.detalle}`);
+                if (out.nuevoSha) this.shaVistas = out.nuevoSha;
+                if (this._pendienteVistas === pend) this._pendienteVistas = null;
             }
         } catch (e) {
             console.error('[GH sync vistas]', e);
@@ -1091,6 +1112,10 @@ const GH = {
             this._timerVistas = setTimeout(() => this._enviarVistas(), 5000);
         } finally {
             this._enviandoVistas = false;
+        }
+        if (reintentar || (this._pendienteVistas && this._pendienteVistas !== pend)) {
+            if (this._timerVistas) clearTimeout(this._timerVistas);
+            this._timerVistas = setTimeout(() => this._enviarVistas(), reintentar ? 800 : 1500);
         }
     },
 
@@ -1555,6 +1580,11 @@ async function initApp() {
     }
 
     let histTanqueAbierto = null;
+
+    // Despachos terminados (saldo 0): ids del movimiento que los dejó en cero y que
+    // algún admin ya vio. Compartido en vistas.json → la luz se apaga para todos.
+    let terminadosActivo = false;
+    let terminadosVistos = JSON.parse(localStorage.getItem("terminadosVistosV1") || "[]");
 
     function guardarDatos() {
         localStorage.setItem("stockTanquesV3", JSON.stringify(stock));
@@ -2284,6 +2314,7 @@ async function initApp() {
 
     // --- RENDER STOCK ---
     function renderStock(filtro = "") {
+        actualizarBadgeTerminados();
         const container = document.getElementById("stockCards");
         const filtroLower = filtro.toLowerCase();
 
@@ -4228,6 +4259,179 @@ table.detalle td:last-child { text-align: right; font-variant-numeric: tabular-n
     }
 
     // =============================================
+    // DESPACHOS TERMINADOS
+    // =============================================
+    const TERMINADOS_DIAS_LUZ = 7;
+
+    function isoHaceDias(dias) {
+        const d = new Date();
+        d.setDate(d.getDate() - dias);
+        return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+
+    // Un despacho está terminado cuando su saldo quedó en 0. El movimiento que lo
+    // cerró es la última salida (o transferencia saliente) de ese despacho en ese TK;
+    // su id es la clave de "visto" y su fecha define en qué día terminó.
+    function despachosTerminados(dias) {
+        const ultimoMov = new Map();
+        for (const h of historial) {
+            const tipo = h.tipo || "SALIDA";
+            let tk;
+            if (tipo === "SALIDA") tk = h.tanque;
+            else if (tipo === "TRANSFERENCIA") tk = String(h.tanque || "").split("→")[0];
+            else continue;
+            const clave = `${tk}|${h.despacho}`;
+            const prev = ultimoMov.get(clave);
+            if (!prev || (h.id || 0) > (prev.id || 0)) ultimoMov.set(clave, h);
+        }
+        const desde = isoHaceDias(dias);
+        const lista = [];
+        for (const t of stock) {
+            for (const d of t.despachos) {
+                if (d.stock > 0) continue;
+                const h = ultimoMov.get(`${t.tanque}|${d.despacho}`);
+                if (!h || !h.id || (h.fecha || "") < desde) continue;
+                lista.push({
+                    id: h.id,
+                    tanque: t.tanque,
+                    producto: t.producto || h.producto || "",
+                    cliente: d.cliente || h.cliente || t.cliente || "",
+                    despacho: d.despacho,
+                    fecha: h.fecha || "",
+                    hora: h.hora || "",
+                    tipo: h.tipo || "SALIDA",
+                    kilos: h.kilos || 0,
+                    usuario: h.usuario || "",
+                });
+            }
+        }
+        return lista.sort((a, b) => `${b.fecha} ${b.hora}`.localeCompare(`${a.fecha} ${a.hora}`) || b.id - a.id);
+    }
+
+    function setTerminadosVistos(ids) {
+        terminadosVistos = ids;
+        localStorage.setItem("terminadosVistosV1", JSON.stringify(ids));
+    }
+
+    function terminadosSinVer() {
+        const vistos = new Set(terminadosVistos);
+        return despachosTerminados(TERMINADOS_DIAS_LUZ).filter(t => !vistos.has(t.id));
+    }
+
+    function actualizarBadgeTerminados() {
+        if (!terminadosActivo) return;
+        const btn = document.getElementById("btnTerminados");
+        const luz = document.getElementById("luzTerminados");
+        if (!btn || !luz) return;
+        const n = terminadosSinVer().length;
+        luz.textContent = n;
+        luz.classList.toggle("hidden", n === 0);
+        btn.classList.toggle("con-nuevos", n > 0);
+        btn.title = n > 0
+            ? `${n} despacho(s) terminado(s) que todavía nadie abrió`
+            : "Despachos terminados (saldo 0)";
+    }
+
+    async function sincronizarTerminadosDesdeGH() {
+        const remoto = await GH.cargarVistas();
+        if (!remoto) return;
+        const unidos = Array.from(new Set([...terminadosVistos, ...remoto.terminadosVistos]));
+        if (unidos.length !== terminadosVistos.length) setTerminadosVistos(unidos);
+        actualizarBadgeTerminados();
+    }
+
+    function marcarTerminadosVistos(ids) {
+        const vistos = new Set(terminadosVistos);
+        const nuevos = ids.filter(id => !vistos.has(id));
+        if (nuevos.length === 0) return;
+        setTerminadosVistos([...terminadosVistos, ...nuevos]);
+        GH.guardarTerminadosVistos(terminadosVistos);
+        actualizarBadgeTerminados();
+    }
+
+    // Los que estaban sin ver al abrir el modal conservan la luz mientras siga abierto,
+    // así se distinguen de los ya vistos aunque al abrirlo queden marcados para todos.
+    let terminadosNuevosSesion = new Set();
+
+    function renderTerminados() {
+        const dias = parseInt(document.getElementById("terminadosRango").value, 10);
+        const lista = despachosTerminados(dias);
+        const vistos = new Set(terminadosVistos);
+        lista.forEach(t => { if (!vistos.has(t.id)) terminadosNuevosSesion.add(t.id); });
+
+        const tbody = document.querySelector("#tablaTerminados tbody");
+        const resumen = document.getElementById("terminadosResumen");
+        const nuevos = lista.filter(t => terminadosNuevosSesion.has(t.id)).length;
+        resumen.textContent = lista.length === 0
+            ? ""
+            : `${lista.length} despacho(s) terminado(s)${nuevos ? ` · ${nuevos} nuevo(s)` : ""}`;
+
+        if (lista.length === 0) {
+            tbody.innerHTML = '<tr class="empty-row"><td colspan="8">No hay despachos terminados en el período.</td></tr>';
+        } else {
+            tbody.innerHTML = lista.map(t => {
+                const nuevo = terminadosNuevosSesion.has(t.id);
+                const fecha = t.fecha ? t.fecha.split("-").reverse().join("/") : "-";
+                const via = t.tipo === "TRANSFERENCIA" ? ' <span class="tipo-badge tipo-transferencia">TRF</span>' : "";
+                return `<tr class="${nuevo ? "fila-nueva" : ""}" data-despacho="${_escAttr(t.despacho)}" tabindex="0" title="Ver movimientos del despacho">
+                    <td>${nuevo ? '<span class="circulo-nuevo" aria-label="Nuevo"></span>' : ""}</td>
+                    <td>${fecha}<br><small>${t.hora || ""}</small></td>
+                    <td><strong>TK ${_escHtml(t.tanque)}</strong></td>
+                    <td><code>${_escHtml(t.despacho)}</code></td>
+                    <td>${_escHtml(t.producto)}</td>
+                    <td>${_escHtml(t.cliente) || "-"}</td>
+                    <td>${formatKg(t.kilos)} kg${via}</td>
+                    <td>${_escHtml((t.usuario || "-").toUpperCase())}</td>
+                </tr>`;
+            }).join("");
+        }
+        marcarTerminadosVistos(lista.map(t => t.id));
+    }
+
+    function abrirTerminados() {
+        terminadosNuevosSesion = new Set();
+        document.getElementById("terminadosRango").value = String(TERMINADOS_DIAS_LUZ);
+        document.getElementById("modalTerminados").classList.remove("hidden");
+        renderTerminados();
+        document.getElementById("btnCerrarTerminados").focus();
+    }
+
+    function cerrarTerminados() {
+        document.getElementById("modalTerminados").classList.add("hidden");
+        terminadosNuevosSesion = new Set();
+    }
+
+    function irAHistorialDespacho(despacho) {
+        cerrarTerminados();
+        document.querySelector('.tab[data-tab="historial"]')?.click();
+        document.querySelector('#historial .sub-tab[data-subtab="histPorDespacho"]')?.click();
+        renderHistDespachoDetalle(despacho);
+    }
+
+    function inicializarTerminados() {
+        const btn = document.getElementById("btnTerminados");
+        const modalTerm = document.getElementById("modalTerminados");
+        if (!btn || !modalTerm) return;
+        terminadosActivo = true;
+        btn.classList.remove("hidden");
+        btn.addEventListener("click", abrirTerminados);
+        document.getElementById("btnCerrarTerminados").addEventListener("click", cerrarTerminados);
+        document.getElementById("terminadosRango").addEventListener("change", renderTerminados);
+        modalTerm.addEventListener("click", (e) => { if (e.target === modalTerm) cerrarTerminados(); });
+        document.addEventListener("keydown", (e) => {
+            if (e.key === "Escape" && !modalTerm.classList.contains("hidden")) cerrarTerminados();
+        });
+        const tbody = document.querySelector("#tablaTerminados tbody");
+        const abrirFila = (tr) => { if (tr && tr.dataset.despacho) irAHistorialDespacho(tr.dataset.despacho); };
+        tbody.addEventListener("click", (e) => abrirFila(e.target.closest("tr[data-despacho]")));
+        tbody.addEventListener("keydown", (e) => {
+            if (e.key === "Enter") abrirFila(e.target.closest("tr[data-despacho]"));
+        });
+        actualizarBadgeTerminados();
+        sincronizarTerminadosDesdeGH();
+    }
+
+    // =============================================
     // PLAN DE CARGAS (importacion desde Gmail)
     // =============================================
     let planes = {};
@@ -4820,7 +5024,12 @@ table.detalle td:last-child { text-align: right; font-variant-numeric: tabular-n
                     if (filasAntes !== filasDespues) renderPlan();
                 }
             }
+            // 3) Terminados: solo se consulta si acá todavía figura alguno sin ver,
+            // para apagar la luz cuando otro admin ya los abrió.
+            if (terminadosSinVer().length > 0) await sincronizarTerminadosDesdeGH();
         }, 30000);
+
+        inicializarTerminados();
 
         // --- BARCOS: tracking AIS ---
         inicializarBarcos();

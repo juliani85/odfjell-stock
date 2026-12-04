@@ -50,6 +50,7 @@
                 </div>
                 <div class="header-user">
                     <span id="syncEstado" class="sync-pill sync-sincronizado" title="Sincronizado con el servidor"></span>
+                    <button class="btn-terminados hidden" id="btnTerminados" type="button" title="Despachos terminados (saldo 0)"><span class="btn-terminados-ver">Ver </span>terminados <span id="luzTerminados" class="luz-terminados hidden">0</span></button>
                     <span id="usuarioLogueado"></span>
                     <button class="btn-ayuda" id="btnAyuda" type="button" title="Ayuda — manual del sistema" aria-label="Ayuda">?</button>
                     <button class="btn btn-secondary btn-sm hidden" id="btnInstalarApp" title="Instalar como app en el celular">📲 Instalar app</button>
@@ -998,6 +999,46 @@
             <div id="modalInfoBody"></div>
             <div class="modal-actions">
                 <button class="btn btn-primary" id="btnModalInfoOk">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal de despachos terminados -->
+    <div id="modalTerminados" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTerminadosTitulo">
+        <div class="modal-content modal-terminados">
+            <div class="terminados-header">
+                <h3 id="modalTerminadosTitulo">Despachos terminados</h3>
+                <label class="terminados-rango">Período
+                    <select id="terminadosRango">
+                        <option value="0">Hoy</option>
+                        <option value="1">Desde ayer</option>
+                        <option value="3">Últimos 3 días</option>
+                        <option value="7">Últimos 7 días</option>
+                        <option value="30">Últimos 30 días</option>
+                    </select>
+                </label>
+            </div>
+            <p class="terminados-ayuda">Despachos que quedaron con saldo 0. La luz verde marca los que nadie había abierto todavía. Click en una fila para ver sus movimientos.</p>
+            <p id="terminadosResumen" class="terminados-resumen"></p>
+            <div class="table-container">
+                <table id="tablaTerminados">
+                    <thead>
+                        <tr>
+                            <th aria-label="Nuevo"></th>
+                            <th>Terminó</th>
+                            <th>TK</th>
+                            <th>Despacho</th>
+                            <th>Producto</th>
+                            <th>Cliente</th>
+                            <th>Último mov.</th>
+                            <th>Usuario</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="btnCerrarTerminados" type="button">Cerrar</button>
             </div>
         </div>
     </div>

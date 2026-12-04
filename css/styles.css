@@ -1011,6 +1011,80 @@ tbody tr:hover { background: var(--gray-50); }
     text-align: center;
 }
 
+/* Despachos terminados: botón del encabezado con luz verde + modal */
+.btn-terminados {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    height: 30px;
+    padding: 0 0.85rem;
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: white;
+    background: transparent;
+    border: 1.5px solid rgba(255,255,255,0.55);
+    border-radius: 15px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+}
+.btn-terminados.hidden { display: none; }
+.btn-terminados:hover { background: rgba(255,255,255,0.18); border-color: white; }
+.btn-terminados:focus-visible { outline: 2px solid white; outline-offset: 2px; }
+.btn-terminados.con-nuevos { border-color: #4ade80; }
+.luz-terminados {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 0.35rem;
+    border-radius: 10px;
+    background: #22c55e;
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 700;
+    box-shadow: 0 0 8px rgba(34, 197, 94, 0.9);
+    animation: pulso 1.5s ease-in-out infinite;
+}
+.luz-terminados.hidden { display: none; }
+@media (prefers-reduced-motion: reduce) {
+    .luz-terminados, .circulo-nuevo { animation: none; }
+}
+@media (max-width: 768px) {
+    .btn-terminados { height: 28px; padding: 0 0.6rem; font-size: 0.75rem; border-radius: 14px; }
+    .btn-terminados-ver { display: none; }
+}
+.modal-terminados {
+    max-width: 960px;
+    max-height: 88vh;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+}
+.modal-terminados .table-container { overflow: auto; flex: 1 1 auto; min-height: 0; }
+.terminados-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+.terminados-header h3 { margin: 0; }
+.terminados-rango { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--gray-700); }
+.terminados-rango select { padding: 0.35rem 0.5rem; border: 1px solid var(--gray-300); border-radius: 6px; font: inherit; }
+.modal-content .terminados-ayuda { margin: 0.75rem 0 0.25rem; font-size: 0.8rem; color: var(--gray-500); }
+.modal-content .terminados-resumen { margin: 0 0 0.5rem; font-size: 0.85rem; font-weight: 600; color: var(--gray-700); }
+#tablaTerminados { width: 100%; font-size: 0.8rem; }
+#tablaTerminados th, #tablaTerminados td { padding: 0.45rem 0.5rem; vertical-align: middle; }
+#tablaTerminados th:first-child, #tablaTerminados td:first-child { width: 24px; text-align: center; }
+#tablaTerminados td code { font-size: 0.78rem; word-break: break-all; }
+#tablaTerminados tbody tr[data-despacho] { cursor: pointer; }
+#tablaTerminados tbody tr[data-despacho]:hover { background: var(--gray-50); }
+#tablaTerminados tbody tr[data-despacho]:focus-visible { outline: 2px solid var(--primary); outline-offset: -2px; }
+
 /* Luz que titila — despachos con diferencia sin resolver */
 @keyframes titilar {
     0%, 100% { opacity: 1; }

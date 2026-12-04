@@ -3058,26 +3058,23 @@
       "buque": "STOLT NIKE",
       "manifiesto": "",
       "agencia": "WAVE",
-      "cuit": "",
+      "cuit": "30-71631314-6",
       "fecha": "2026-11-20",
       "notaNumero": "",
-      "filas": [
+      "filas": [],
+      "dap": [],
+      "exportaciones": [
         {
-          "solPart": "26008EC01012420E",
-          "cto": "",
-          "mercaderia": "BENZOL",
-          "receptor": "TERNIUM",
-          "kgDeclarados": 800000,
-          "tkDestino": "71-73",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "documento": "26008EC01012420E",
+          "producto": "BENZOL",
+          "cantDoctada": 800000,
+          "cantResult": 799732
         }
       ],
-      "dap": [],
-      "exportaciones": [],
-      "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-11-17T15:37:25.337Z"
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-04T11:40:01.646Z",
+      "archivada": true,
+      "archivadaTs": "2026-12-04T11:39:51.457Z"
     },
     {
       "id": 1795003097875,

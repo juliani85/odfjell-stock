@@ -3820,6 +3820,32 @@
       "exportaciones": [],
       "actualizadoPor": "julian",
       "actualizadoTs": "2026-12-04T11:37:04.638Z"
+    },
+    {
+      "id": 1796384298221,
+      "buque": "STOLT OCELOT",
+      "manifiesto": "",
+      "agencia": "",
+      "cuit": "",
+      "fecha": "2026-12-10",
+      "notaNumero": "",
+      "filas": [
+        {
+          "solPart": "2462",
+          "cto": "517",
+          "mercaderia": "VINYL ACETATE",
+          "receptor": "INMOBAL",
+          "kgDeclarados": 100024,
+          "tkDestino": "30",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        }
+      ],
+      "dap": [],
+      "exportaciones": [],
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-04T11:38:18.221Z"
     }
   ]
 }

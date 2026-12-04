@@ -3626,6 +3626,29 @@
       "exportaciones": [],
       "actualizadoPor": "julian",
       "actualizadoTs": "2026-12-04T11:38:18.221Z"
+    },
+    {
+      "id": 1796384391456,
+      "buque": "STOLT NIKE",
+      "manifiesto": "",
+      "agencia": "WAVE",
+      "cuit": "30-71631314-6",
+      "fecha": "2026-11-20",
+      "notaNumero": "",
+      "filas": [],
+      "dap": [],
+      "exportaciones": [
+        {
+          "documento": "26008EC01012420E",
+          "producto": "BENZOL",
+          "cantDoctada": 800000,
+          "cantResult": 799732
+        }
+      ],
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-04T11:39:51.456Z",
+      "archivada": true,
+      "archivadaTs": "2026-12-04T11:39:51.456Z"
     }
   ]
 }

@@ -3539,10 +3539,32 @@
         {
           "solPart": "2456",
           "cto": "3801",
-          "mercaderia": "fenol",
-          "receptor": "atanor",
+          "mercaderia": "FENOL",
+          "receptor": "ATANOR",
           "kgDeclarados": 699966,
           "tkDestino": "80-85",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2463",
+          "cto": "3701",
+          "mercaderia": "VORANOL",
+          "receptor": "PBB",
+          "kgDeclarados": 500549,
+          "tkDestino": "27-28-29-31-32",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2460",
+          "cto": "40",
+          "mercaderia": "ALKONAT L70",
+          "receptor": "UNILEVER",
+          "kgDeclarados": 699554,
+          "tkDestino": "10-14",
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
@@ -3550,8 +3572,8 @@
       ],
       "dap": [],
       "exportaciones": [],
-      "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-12-02T13:19:26.614Z"
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-04T11:36:42.816Z"
     },
     {
       "id": 1796384202814,

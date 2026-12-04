@@ -3565,12 +3565,34 @@
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
+        },
+        {
+          "solPart": "2469",
+          "cto": "41",
+          "mercaderia": "ALKONAT L10",
+          "receptor": "UNILEVER",
+          "kgDeclarados": 499593,
+          "tkDestino": "74-82",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2460",
+          "cto": "40",
+          "mercaderia": "ALOKNAT L70",
+          "receptor": "UNILEVER",
+          "kgDeclarados": 699554,
+          "tkDestino": "10-14",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-04T11:37:04.639Z"
+      "actualizadoTs": "2026-12-04T13:38:51.098Z"
     },
     {
       "id": 1796384202814,

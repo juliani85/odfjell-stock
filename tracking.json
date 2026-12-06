@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T16:50:26.139235Z",
+  "actualizado": "2026-12-06T17:00:39.114075Z",
   "barcos": {
     "9168635": {
       "estado": "en_route",
@@ -17,7 +17,7 @@
     "9143207": {
       "estado": "en_route",
       "destino": "KM 210 PARANA GUAZU",
-      "velocidad_nudos": 4.5,
+      "velocidad_nudos": 7.0,
       "eta": "2026-12-06T22:00:00Z",
       "calado_m": 6.9,
       "nav_status": "Under way using engine",
@@ -26,7 +26,7 @@
       "error": null,
       "imo": "9143207",
       "nombre": "BOW FLORA",
-      "ultimo_fetch": "2026-12-06T16:50:26.139235Z"
+      "ultimo_fetch": "2026-12-06T17:00:39.114075Z"
     },
     "9459539": {
       "estado": "en_route",
@@ -39,7 +39,7 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-06T13:00:31.191298Z"
+      "ultimo_fetch": "2026-12-06T17:00:39.114075Z"
     }
   }
 }

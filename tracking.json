@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T18:10:27.025167Z",
+  "actualizado": "2026-12-06T18:20:27.998826Z",
   "barcos": {
     "9168635": {
       "estado": "en_route",
@@ -17,7 +17,7 @@
     "9143207": {
       "estado": "en_route",
       "destino": "KM 210 PARANA GUAZU",
-      "velocidad_nudos": 3.4,
+      "velocidad_nudos": 6.1,
       "eta": "2026-12-06T22:00:00Z",
       "calado_m": 6.9,
       "nav_status": "Under way using engine",
@@ -26,7 +26,7 @@
       "error": null,
       "imo": "9143207",
       "nombre": "BOW FLORA",
-      "ultimo_fetch": "2026-12-06T18:10:27.025167Z"
+      "ultimo_fetch": "2026-12-06T18:20:27.998826Z"
     },
     "9459539": {
       "estado": "en_route",

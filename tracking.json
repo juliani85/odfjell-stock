@@ -1,24 +1,22 @@
 {
-  "actualizado": "2026-12-07T03:10:28.044343Z",
+  "actualizado": "2026-12-07T03:20:27.647137Z",
   "barcos": {
     "9168635": {
-      "estado": "en_route",
-      "destino": "Santos, Brazil",
-      "velocidad_nudos": 8.6,
-      "eta": "2026-12-06T21:00:00Z",
+      "estado": "en_puerto",
+      "puerto_actual": "Santos, Brazil",
+      "arribo": "2026-12-07T00:14:00Z",
       "calado_m": 10.2,
-      "nav_status": "Under way using engine",
+      "nav_status": "Moored",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-06T23:10:29.237408Z"
+      "ultimo_fetch": "2026-12-07T03:20:27.647137Z"
     },
     "9143207": {
       "estado": "en_route",
       "destino": "KM 210 PARANA GUAZU",
-      "velocidad_nudos": 0.1,
       "eta": "2026-12-06T22:00:00Z",
       "calado_m": 6.9,
       "nav_status": "At anchor",
@@ -27,7 +25,7 @@
       "error": null,
       "imo": "9143207",
       "nombre": "BOW FLORA",
-      "ultimo_fetch": "2026-12-07T03:10:28.044343Z"
+      "ultimo_fetch": "2026-12-07T03:20:27.647137Z"
     },
     "9459539": {
       "estado": "en_route",

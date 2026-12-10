@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T18:20:40.147855Z",
+  "actualizado": "2026-12-10T18:30:34.322080Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -25,12 +25,12 @@
       "error": null,
       "imo": "9143207",
       "nombre": "BOW FLORA",
-      "ultimo_fetch": "2026-12-10T18:20:40.147855Z"
+      "ultimo_fetch": "2026-12-10T18:30:34.322080Z"
     },
     "9459539": {
       "estado": "en_route",
       "destino": "Suape, Brazil",
-      "velocidad_nudos": 12.6,
+      "velocidad_nudos": 12.5,
       "eta": "2026-12-18T06:00:00Z",
       "calado_m": 9.2,
       "nav_status": "Under way using engine",
@@ -39,7 +39,7 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-10T14:30:29.325180Z"
+      "ultimo_fetch": "2026-12-10T18:30:34.322080Z"
     }
   }
 }

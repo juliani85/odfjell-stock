@@ -1,18 +1,18 @@
 {
-  "actualizado": "2026-12-11T18:40:27.898314Z",
+  "actualizado": "2026-12-11T18:50:39.796911Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
       "puerto_actual": "Santos Anch., Brazil",
       "arribo": "2026-12-11T14:17:00Z",
-      "calado_m": 9.6,
+      "calado_m": 9.4,
       "nav_status": "At anchor",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-11T14:50:28.762557Z"
+      "ultimo_fetch": "2026-12-11T18:50:39.796911Z"
     },
     "9459539": {
       "estado": "en_route",

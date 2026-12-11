@@ -3329,7 +3329,7 @@
     {
       "id": 1796125316420,
       "buque": "BOW FLORA",
-      "manifiesto": "",
+      "manifiesto": "31365E",
       "agencia": "B&M",
       "cuit": "30-71631314-6",
       "fecha": "2026-12-05",
@@ -3342,9 +3342,9 @@
           "receptor": "PBB",
           "kgDeclarados": 367087,
           "tkDestino": "75-76",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2167Z",
+          "medic": "251",
+          "kgResultantes": 364334
         },
         {
           "solPart": "2335",
@@ -3353,9 +3353,9 @@
           "receptor": "PBB",
           "kgDeclarados": 119422,
           "tkDestino": "41",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2166P",
+          "medic": "252",
+          "kgResultantes": 120831
         },
         {
           "solPart": "2336",
@@ -3364,9 +3364,9 @@
           "receptor": "PBB",
           "kgDeclarados": 99750,
           "tkDestino": "96",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2184P",
+          "medic": "248",
+          "kgResultantes": 99673
         },
         {
           "solPart": "2347",
@@ -3375,9 +3375,9 @@
           "receptor": "BRENNTAG",
           "kgDeclarados": 250829,
           "tkDestino": "33",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2165Y",
+          "medic": "253",
+          "kgResultantes": 242370
         },
         {
           "solPart": "2346",
@@ -3386,9 +3386,9 @@
           "receptor": "BRENNTAG",
           "kgDeclarados": 398609,
           "tkDestino": "23",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2164N",
+          "medic": "254",
+          "kgResultantes": 398570
         },
         {
           "solPart": "2345",
@@ -3397,9 +3397,9 @@
           "receptor": "BRENNTAG",
           "kgDeclarados": 402910,
           "tkDestino": "81",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2163M",
+          "medic": "255",
+          "kgResultantes": 402959
         },
         {
           "solPart": "2382",
@@ -3408,9 +3408,9 @@
           "receptor": "INQUIBA",
           "kgDeclarados": 50000,
           "tkDestino": "67-24",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2172M",
+          "medic": "250",
+          "kgResultantes": 49969
         },
         {
           "solPart": "2383",
@@ -3419,9 +3419,9 @@
           "receptor": "DALGAR",
           "kgDeclarados": 31325,
           "tkDestino": "67-24",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2171L",
+          "medic": "250",
+          "kgResultantes": 31306
         },
         {
           "solPart": "2411",
@@ -3430,9 +3430,9 @@
           "receptor": "QUIMICA CALLEGARI",
           "kgDeclarados": 149626,
           "tkDestino": "96",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2183Y",
+          "medic": "248",
+          "kgResultantes": 149511
         },
         {
           "solPart": "2410",
@@ -3452,20 +3452,20 @@
           "receptor": "DIRANSA",
           "kgDeclarados": 150000,
           "tkDestino": "67-24",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2168R",
+          "medic": "250",
+          "kgResultantes": 149908
         },
         {
           "solPart": "2424",
-          "cto": "otus2606 flor 160",
+          "cto": "otus2606 flor 1602",
           "mercaderia": "BUTYL ACRYLATE",
           "receptor": "DISAL",
           "kgDeclarados": 140000,
           "tkDestino": "24-67",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2169S",
+          "medic": "250",
+          "kgResultantes": 139915
         },
         {
           "solPart": "2442",
@@ -3474,9 +3474,9 @@
           "receptor": "CRILEN",
           "kgDeclarados": 140000,
           "tkDestino": "24-67",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2170K",
+          "medic": "250",
+          "kgResultantes": 139915
         },
         {
           "solPart": "2450",
@@ -3485,9 +3485,9 @@
           "receptor": "VARTECO",
           "kgDeclarados": 143276,
           "tkDestino": "54-63",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2173N",
+          "medic": "249",
+          "kgResultantes": 141136
         },
         {
           "solPart": "2446",
@@ -3496,9 +3496,9 @@
           "receptor": "AGROFACIL",
           "kgDeclarados": 106000,
           "tkDestino": "54-63",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2174Y",
+          "medic": "249",
+          "kgResultantes": 104419
         },
         {
           "solPart": "2447",
@@ -3507,9 +3507,9 @@
           "receptor": "FARMCHEM",
           "kgDeclarados": 53000,
           "tkDestino": "54-63",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2181M-2182N",
+          "medic": "249",
+          "kgResultantes": 52210
         },
         {
           "solPart": "2448",
@@ -3518,9 +3518,9 @@
           "receptor": "MINERA EXAR",
           "kgDeclarados": 114500,
           "tkDestino": "54-63",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2175P-76Z-77R-78S-79T-80L-81M-82N",
+          "medic": "249",
+          "kgResultantes": 112793
         },
         {
           "solPart": "2449",
@@ -3529,9 +3529,9 @@
           "receptor": "TRAPALCO",
           "kgDeclarados": 26500,
           "tkDestino": "54-63",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2178S",
+          "medic": "249",
+          "kgResultantes": 26105
         },
         {
           "solPart": "2456",
@@ -3540,9 +3540,9 @@
           "receptor": "ATANOR",
           "kgDeclarados": 699966,
           "tkDestino": "80-85",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2162L",
+          "medic": "256",
+          "kgResultantes": 697784
         },
         {
           "solPart": "2463",
@@ -3551,9 +3551,9 @@
           "receptor": "PBB",
           "kgDeclarados": 500549,
           "tkDestino": "27-28-29-31-32",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2161K",
+          "medic": "257",
+          "kgResultantes": 501232
         },
         {
           "solPart": "2460",
@@ -3562,9 +3562,9 @@
           "receptor": "UNILEVER",
           "kgDeclarados": 699554,
           "tkDestino": "10-14",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2159R",
+          "medic": "259",
+          "kgResultantes": 692075
         },
         {
           "solPart": "2469",
@@ -3573,26 +3573,15 @@
           "receptor": "UNILEVER",
           "kgDeclarados": 499593,
           "tkDestino": "74-82",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
-        },
-        {
-          "solPart": "2460",
-          "cto": "40",
-          "mercaderia": "ALOKNAT L70",
-          "receptor": "UNILEVER",
-          "kgDeclarados": 699554,
-          "tkDestino": "10-14",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2160J",
+          "medic": "258",
+          "kgResultantes": 498970
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-04T13:38:51.098Z"
+      "actualizadoTs": "2026-12-11T12:14:47.750Z"
     },
     {
       "id": 1796384202814,

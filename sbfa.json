@@ -3578,10 +3578,29 @@
           "kgResultantes": 498970
         }
       ],
-      "dap": [],
+      "dap": [
+        {
+          "documento": "26008IC65000055T",
+          "cto": "ALCOHOL ISO",
+          "cantDoctada": 598677,
+          "cantResult": null
+        },
+        {
+          "documento": "26008IC65000054S",
+          "cto": "ALCOHOL ISO",
+          "cantDoctada": 148722,
+          "cantResult": null
+        },
+        {
+          "documento": "26008IC65000056U",
+          "cto": "ACETATO DE ETILO",
+          "cantDoctada": 885198,
+          "cantResult": null
+        }
+      ],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-11T12:14:47.750Z"
+      "actualizadoTs": "2026-12-11T12:34:28.041Z"
     },
     {
       "id": 1796384202814,

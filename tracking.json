@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-12T02:10:28.158726Z",
+  "actualizado": "2026-12-12T02:20:31.013369Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -33,7 +33,7 @@
       "error": "sin respuesta de vesselfinder",
       "imo": "2440045",
       "nombre": "NEW ORLEANS",
-      "ultimo_fetch": "2026-12-12T00:20:27.058090Z"
+      "ultimo_fetch": "2026-12-12T02:20:31.013369Z"
     }
   }
 }

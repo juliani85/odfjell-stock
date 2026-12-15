@@ -3689,6 +3689,120 @@
       "actualizadoTs": "2026-12-04T11:40:01.646Z",
       "archivada": true,
       "archivadaTs": "2026-12-04T11:39:51.456Z"
+    },
+    {
+      "id": 1797343813236,
+      "buque": "NEW ORLEANS",
+      "manifiesto": "",
+      "agencia": "",
+      "cuit": "",
+      "fecha": "2026-12-15",
+      "notaNumero": "",
+      "filas": [
+        {
+          "solPart": "2534",
+          "cto": "180E",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "AUTO VENTURES",
+          "kgDeclarados": 81000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2533",
+          "cto": "180A-180B",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "FAST CHEMICAL",
+          "kgDeclarados": 810000,
+          "tkDestino": "1-3-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2532",
+          "cto": "180D",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "TOTAL ENERGIES",
+          "kgDeclarados": 292000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2531",
+          "cto": "180C",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "QUIMICA TRUE",
+          "kgDeclarados": 200000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2530",
+          "cto": "180M",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "POLYKIM",
+          "kgDeclarados": 27000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2529",
+          "cto": "180V",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "LAQUIMAR",
+          "kgDeclarados": 27000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2528",
+          "cto": "180U",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "INDUSTRIAS QUIMICAS DEM",
+          "kgDeclarados": 27000,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2527",
+          "cto": "180F-G-H-I-J-K-L-N-O-P-Q-R-S-T-W",
+          "mercaderia": "MONOETILENGLICOL",
+          "receptor": "MILBERG",
+          "kgDeclarados": 524568,
+          "tkDestino": "1-36-5-47",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2509",
+          "cto": "30",
+          "mercaderia": "ARCOL F3040",
+          "receptor": "ALKANOS",
+          "kgDeclarados": 419197,
+          "tkDestino": "69",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        }
+      ],
+      "dap": [],
+      "exportaciones": [],
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-15T14:10:13.236Z"
     }
   ]
 }

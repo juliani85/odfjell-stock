@@ -3696,7 +3696,7 @@
       "manifiesto": "",
       "agencia": "",
       "cuit": "",
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-20",
       "notaNumero": "",
       "filas": [
         {
@@ -3802,7 +3802,7 @@
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-15T14:10:13.236Z"
+      "actualizadoTs": "2026-12-15T14:14:11.199Z"
     }
   ]
 }

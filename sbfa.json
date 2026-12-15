@@ -3634,8 +3634,8 @@
       "id": 1796384298221,
       "buque": "STOLT OCELOT",
       "manifiesto": "",
-      "agencia": "",
-      "cuit": "",
+      "agencia": "B&M",
+      "cuit": "30-71631314-6",
       "fecha": "2026-12-10",
       "notaNumero": "",
       "filas": [
@@ -3649,12 +3649,23 @@
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
+        },
+        {
+          "solPart": "2535",
+          "cto": "521",
+          "mercaderia": "ACIDO ACETICO",
+          "receptor": "ATANOR",
+          "kgDeclarados": 400009,
+          "tkDestino": "13-14",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-04T11:38:18.221Z"
+      "actualizadoTs": "2026-12-15T14:03:41.248Z"
     },
     {
       "id": 1796384391456,

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T23:30:41.913982Z",
+  "actualizado": "2026-12-15T23:40:29.753212Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -18,14 +18,14 @@
       "estado": "en_route",
       "destino": "Suape, Brazil",
       "velocidad_nudos": 12.9,
-      "eta": "2026-12-18T06:00:00Z",
+      "eta": "2026-12-18T09:00:00Z",
       "calado_m": 9.2,
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-15T19:40:27.819696Z"
+      "ultimo_fetch": "2026-12-15T23:40:29.753212Z"
     },
     "2440045": {
       "fuente": null,

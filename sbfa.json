@@ -3020,11 +3020,11 @@
           "kgResultantes": null
         },
         {
-          "solPart": "2570",
-          "cto": "otus2605 foru1701",
+          "solPart": "2570-2572",
+          "cto": "otus2605 foru1701-1702",
           "mercaderia": "butilo",
-          "receptor": "diransa",
-          "kgDeclarados": 168000,
+          "receptor": "diransa-crilen",
+          "kgDeclarados": 308000,
           "tkDestino": "67-24",
           "sbfa": "",
           "medic": "",
@@ -3062,12 +3062,23 @@
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
+        },
+        {
+          "solPart": "2571",
+          "cto": "otus2605foru2702",
+          "mercaderia": "vinilo",
+          "receptor": "crilen",
+          "kgDeclarados": 56000,
+          "tkDestino": "67-24",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-12-17T16:11:04.631Z"
+      "actualizadoTs": "2026-12-17T17:36:59.085Z"
     },
     {
       "id": 1794572460605,

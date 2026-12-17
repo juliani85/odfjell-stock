@@ -3020,17 +3020,6 @@
           "kgResultantes": null
         },
         {
-          "solPart": "2570-2572",
-          "cto": "otus2605 foru1701-1702",
-          "mercaderia": "butilo",
-          "receptor": "diransa-crilen",
-          "kgDeclarados": 308000,
-          "tkDestino": "67-24",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
-        },
-        {
           "solPart": "2559",
           "cto": "otus2605foru3300",
           "mercaderia": "exxsol d 60",
@@ -3064,11 +3053,22 @@
           "kgResultantes": null
         },
         {
-          "solPart": "2571",
-          "cto": "otus2605foru2702",
+          "solPart": "2571-2563",
+          "cto": "otus2605foru2702-2704",
           "mercaderia": "vinilo",
-          "receptor": "crilen",
-          "kgDeclarados": 56000,
+          "receptor": "crilen-DALGAR",
+          "kgDeclarados": 99965,
+          "tkDestino": "67-24",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2562-2564-2570-2572",
+          "cto": "OTUS2605 FORU1705-1706-1704-otus2605 foru1701-1702",
+          "mercaderia": "BUTILO",
+          "receptor": "DALGAR-INQUIBA-DIRANSA-CRILEN",
+          "kgDeclarados": 516915,
           "tkDestino": "67-24",
           "sbfa": "",
           "medic": "",
@@ -3078,7 +3078,7 @@
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-12-17T17:38:33.063Z"
+      "actualizadoTs": "2026-12-17T18:24:35.104Z"
     },
     {
       "id": 1794572460605,

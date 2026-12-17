@@ -3003,8 +3003,8 @@
       "id": 1793971036156,
       "buque": "BOW FORTUNE",
       "manifiesto": "",
-      "agencia": "",
-      "cuit": "",
+      "agencia": "B&M",
+      "cuit": "30-71631314-6",
       "fecha": "2026-11-06",
       "notaNumero": "",
       "filas": [
@@ -3018,12 +3018,56 @@
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
+        },
+        {
+          "solPart": "2570",
+          "cto": "otus2605 foru1701",
+          "mercaderia": "butilo",
+          "receptor": "diransa",
+          "kgDeclarados": 168000,
+          "tkDestino": "67-24",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2559",
+          "cto": "otus2605foru3300",
+          "mercaderia": "exxsol d 60",
+          "receptor": "brenntag",
+          "kgDeclarados": 300365,
+          "tkDestino": "23-48",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2560",
+          "cto": "otus2605 foru 3600",
+          "mercaderia": "isopar l",
+          "receptor": "brenntag",
+          "kgDeclarados": 296488,
+          "tkDestino": "81",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2561",
+          "cto": "otus2605 foru3801",
+          "mercaderia": "solvesso 200",
+          "receptor": "brenntag",
+          "kgDeclarados": 251016,
+          "tkDestino": "33-19",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-11-06T13:17:16.156Z"
+      "actualizadoTs": "2026-12-17T16:11:04.631Z"
     },
     {
       "id": 1794572460605,
@@ -3725,7 +3769,7 @@
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-12-17T15:13:14.683Z"
+      "actualizadoTs": "2026-12-17T15:13:50.105Z"
     }
   ]
 }

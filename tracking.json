@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T04:10:27.101835Z",
+  "actualizado": "2026-12-17T04:20:32.062764Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -25,7 +25,7 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-17T00:20:26.944233Z"
+      "ultimo_fetch": "2026-12-17T04:20:32.062764Z"
     },
     "2440045": {
       "fuente": null,

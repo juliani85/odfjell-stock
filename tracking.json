@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T04:30:49.976734Z",
+  "actualizado": "2026-12-18T04:40:47.082860Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -25,14 +25,14 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-18T00:40:35.324373Z"
+      "ultimo_fetch": "2026-12-18T04:40:47.082860Z"
     },
     "2440045": {
       "fuente": null,
       "error": "sin respuesta de vesselfinder",
       "imo": "2440045",
       "nombre": "NEW ORLEANS",
-      "ultimo_fetch": "2026-12-18T02:40:33.299808Z"
+      "ultimo_fetch": "2026-12-18T04:40:47.082860Z"
     }
   }
 }

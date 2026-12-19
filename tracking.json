@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T01:10:31.222671Z",
+  "actualizado": "2026-12-19T01:20:48.217259Z",
   "barcos": {
     "9168635": {
       "estado": "en_route",
@@ -12,27 +12,27 @@
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-19T01:10:31.222671Z"
+      "ultimo_fetch": "2026-12-19T01:20:48.217259Z"
     },
     "9459539": {
       "estado": "en_route",
       "destino": "Suape, Brazil",
       "velocidad_nudos": 12.9,
       "eta": "2026-12-18T09:00:00Z",
-      "calado_m": 9.2,
+      "calado_m": 9.4,
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-18T21:10:34.005909Z"
+      "ultimo_fetch": "2026-12-19T01:20:48.217259Z"
     },
     "2440045": {
       "fuente": null,
       "error": "sin respuesta de vesselfinder",
       "imo": "2440045",
       "nombre": "NEW ORLEANS",
-      "ultimo_fetch": "2026-12-18T23:20:31.984621Z"
+      "ultimo_fetch": "2026-12-19T01:20:48.217259Z"
     }
   }
 }

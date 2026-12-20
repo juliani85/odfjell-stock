@@ -1,19 +1,18 @@
 {
-  "actualizado": "2026-12-20T19:40:31.755717Z",
+  "actualizado": "2026-12-20T19:50:31.450442Z",
   "barcos": {
     "9168635": {
-      "estado": "en_route",
-      "destino": "Rio de Janeiro, Brazil",
-      "velocidad_nudos": 3.8,
-      "eta": "2026-12-19T21:00:00Z",
+      "estado": "en_puerto",
+      "puerto_actual": "Rio de Janeiro, Brazil",
+      "arribo": "2026-12-20T16:08:00Z",
       "calado_m": 7.1,
-      "nav_status": "Under way using engine",
+      "nav_status": "Moored",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-20T15:40:42.051546Z"
+      "ultimo_fetch": "2026-12-20T19:50:31.450442Z"
     },
     "9459539": {
       "estado": "en_route",

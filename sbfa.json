@@ -3715,12 +3715,23 @@
           "sbfa": "",
           "medic": "",
           "kgResultantes": null
+        },
+        {
+          "solPart": "2593",
+          "cto": "510",
+          "mercaderia": "ARCOL F3040",
+          "receptor": "ALKANOS",
+          "kgDeclarados": 524474,
+          "tkDestino": "69",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "julian",
-      "actualizadoTs": "2026-12-15T14:03:54.608Z"
+      "actualizadoTs": "2026-12-21T17:18:28.206Z"
     },
     {
       "id": 1796384391456,

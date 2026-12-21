@@ -3792,6 +3792,54 @@
       "exportaciones": [],
       "actualizadoPor": "claudia",
       "actualizadoTs": "2026-12-17T15:13:50.105Z"
+    },
+    {
+      "id": 1797873508205,
+      "buque": "STOLT OCELOT",
+      "manifiesto": "",
+      "agencia": "B&M",
+      "cuit": "30-71631314-6",
+      "fecha": "2026-12-20",
+      "notaNumero": "",
+      "filas": [
+        {
+          "solPart": "2462",
+          "cto": "517",
+          "mercaderia": "VINYL ACETATE",
+          "receptor": "INMOBAL",
+          "kgDeclarados": 100024,
+          "tkDestino": "30",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2535",
+          "cto": "521",
+          "mercaderia": "ACIDO ACETICO",
+          "receptor": "ATANOR",
+          "kgDeclarados": 400009,
+          "tkDestino": "13-14",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2593",
+          "cto": "510",
+          "mercaderia": "ARCOL F3040",
+          "receptor": "ALKANOS",
+          "kgDeclarados": 524474,
+          "tkDestino": "69",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        }
+      ],
+      "dap": [],
+      "exportaciones": [],
+      "actualizadoPor": "julian",
+      "actualizadoTs": "2026-12-21T17:18:28.205Z"
     }
   ]
 }

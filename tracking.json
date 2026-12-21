@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T11:50:30.577480Z",
+  "actualizado": "2026-12-21T12:00:35.569438Z",
   "barcos": {
     "9168635": {
       "estado": "en_puerto",
@@ -12,7 +12,7 @@
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-21T08:00:32.125577Z"
+      "ultimo_fetch": "2026-12-21T12:00:35.569438Z"
     },
     "9459539": {
       "estado": "en_route",
@@ -32,7 +32,7 @@
       "error": "sin respuesta de vesselfinder",
       "imo": "2440045",
       "nombre": "NEW ORLEANS",
-      "ultimo_fetch": "2026-12-21T10:00:35.461327Z"
+      "ultimo_fetch": "2026-12-21T12:00:35.569438Z"
     }
   }
 }

@@ -1,19 +1,6 @@
 {
-  "actualizado": "2026-12-21T18:50:32.201684Z",
+  "actualizado": "2026-12-21T18:54:26.999217Z",
   "barcos": {
-    "9168635": {
-      "estado": "en_puerto",
-      "puerto_actual": "Rio de Janeiro, Brazil",
-      "arribo": "2026-12-20T16:08:00Z",
-      "calado_m": 7.1,
-      "nav_status": "Moored",
-      "zona": "South America East Coast",
-      "fuente": "vesselfinder",
-      "error": null,
-      "imo": "9168635",
-      "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-21T16:10:40.213053Z"
-    },
     "9459539": {
       "estado": "en_route",
       "destino": "Suape, Brazil",
@@ -33,6 +20,19 @@
       "imo": "2440045",
       "nombre": "NEW ORLEANS",
       "ultimo_fetch": "2026-12-21T18:20:48.109421Z"
+    },
+    "9168635": {
+      "estado": "en_puerto",
+      "puerto_actual": "Rio de Janeiro, Brazil",
+      "arribo": "2026-12-20T16:08:00Z",
+      "calado_m": 7.1,
+      "nav_status": "Moored",
+      "zona": "South America East Coast",
+      "fuente": "vesselfinder",
+      "error": null,
+      "imo": "9168635",
+      "nombre": "BOW FORTUNE",
+      "ultimo_fetch": "2026-12-21T16:10:40.213053Z"
     }
   }
 }

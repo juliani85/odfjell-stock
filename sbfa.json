@@ -3805,9 +3805,9 @@
           "receptor": "AUTO VENTURES-FAST-TOTAL-Q.TRUE-POLYKIM-LAQUIMAR-IND.QUIM.DEM-MILBERG",
           "kgDeclarados": 1988568,
           "tkDestino": "1-36-5-47",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2255Y-56P-57Z-58R-59S-60K-61L-62M-63N-64Y-65P-66Z-67R-68S69T-70L-71M-72N-73Y-74P-75Z-76R-77S",
+          "medic": "264",
+          "kgResultantes": 1988733
         },
         {
           "solPart": "2509",
@@ -3816,15 +3816,17 @@
           "receptor": "ALKANOS",
           "kgDeclarados": 419197,
           "tkDestino": "69",
-          "sbfa": "",
-          "medic": "",
-          "kgResultantes": null
+          "sbfa": "2254N",
+          "medic": "265",
+          "kgResultantes": 413808
         }
       ],
       "dap": [],
       "exportaciones": [],
       "actualizadoPor": "claudia",
-      "actualizadoTs": "2026-12-17T15:13:50.105Z"
+      "actualizadoTs": "2026-12-22T14:18:50.223Z",
+      "archivada": true,
+      "archivadaTs": "2026-12-22T14:18:50.223Z"
     },
     {
       "id": 1797873508205,

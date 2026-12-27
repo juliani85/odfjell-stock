@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T01:20:50.569886Z",
+  "actualizado": "2026-12-27T01:30:33.455535Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -12,7 +12,7 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-26T21:30:32.679676Z"
+      "ultimo_fetch": "2026-12-27T01:30:33.455535Z"
     },
     "9168635": {
       "estado": "en_route",
@@ -25,7 +25,7 @@
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-27T01:20:50.569886Z"
+      "ultimo_fetch": "2026-12-27T01:30:33.455535Z"
     }
   }
 }

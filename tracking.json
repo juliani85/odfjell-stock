@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27T02:20:48.438812Z",
+  "actualizado": "2026-12-27T02:30:32.344315Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -17,15 +17,16 @@
     "9168635": {
       "estado": "en_route",
       "destino": "Campana, Argentina",
-      "velocidad_nudos": 12.7,
+      "velocidad_nudos": 6.5,
       "eta": "2026-12-25T18:00:00Z",
       "calado_m": 7.8,
+      "nav_status": "Under way using engine",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2026-12-27T02:20:48.438812Z"
+      "ultimo_fetch": "2026-12-27T02:30:32.344315Z"
     }
   }
 }

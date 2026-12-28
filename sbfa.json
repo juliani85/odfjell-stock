@@ -3875,6 +3875,54 @@
       "exportaciones": [],
       "actualizadoPor": "julian",
       "actualizadoTs": "2026-12-21T17:18:28.205Z"
+    },
+    {
+      "id": 1798459266576,
+      "buque": "BOW CECIL",
+      "manifiesto": "",
+      "agencia": "",
+      "cuit": "",
+      "fecha": "2026-12-28",
+      "notaNumero": "",
+      "filas": [
+        {
+          "solPart": "2611",
+          "cto": "otus2604ceci2401",
+          "mercaderia": "solvesso100",
+          "receptor": "brenntag",
+          "kgDeclarados": 198807,
+          "tkDestino": "21",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2610",
+          "cto": "otus2604ceci2201",
+          "mercaderia": "isopar",
+          "receptor": "brenntag",
+          "kgDeclarados": 249369,
+          "tkDestino": "81-95",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        },
+        {
+          "solPart": "2609",
+          "cto": "otus2604ceci1901",
+          "mercaderia": "exxsol",
+          "receptor": "brenntag",
+          "kgDeclarados": 296964,
+          "tkDestino": "48",
+          "sbfa": "",
+          "medic": "",
+          "kgResultantes": null
+        }
+      ],
+      "dap": [],
+      "exportaciones": [],
+      "actualizadoPor": "claudia",
+      "actualizadoTs": "2026-12-28T12:01:06.577Z"
     }
   ]
 }

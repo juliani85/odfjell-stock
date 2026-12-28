@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-28T11:50:33.078159Z",
+  "actualizado": "2026-12-28T11:59:10.142193Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -27,6 +27,19 @@
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
       "ultimo_fetch": "2026-12-28T11:40:34.813253Z"
+    },
+    "9143219": {
+      "estado": "en_route",
+      "destino": "Santos, Brazil",
+      "velocidad_nudos": 11.7,
+      "eta": "2026-12-30T15:00:00Z",
+      "calado_m": 10.5,
+      "zona": "North West Atlantic Ocean",
+      "fuente": "vesselfinder",
+      "error": null,
+      "imo": "9143219",
+      "nombre": "BOW CECIL",
+      "ultimo_fetch": "2026-12-28T11:59:10.142193Z"
     }
   }
 }

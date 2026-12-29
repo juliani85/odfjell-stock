@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T04:10:34.779661Z",
+  "actualizado": "2026-12-29T04:20:52.586944Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -38,7 +38,7 @@
       "error": null,
       "imo": "9143219",
       "nombre": "BOW CECIL",
-      "ultimo_fetch": "2026-12-29T00:20:33.702940Z"
+      "ultimo_fetch": "2026-12-29T04:20:52.586944Z"
     }
   }
 }

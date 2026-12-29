@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-29T16:40:31.509107Z",
+  "actualizado": "2026-12-29T16:50:33.367693Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -31,14 +31,14 @@
       "estado": "en_route",
       "destino": "Santos, Brazil",
       "velocidad_nudos": 11.7,
-      "eta": "2026-12-31T09:00:00Z",
+      "eta": "2026-12-31T06:00:00Z",
       "calado_m": 10.5,
       "zona": "North West Atlantic Ocean",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9143219",
       "nombre": "BOW CECIL",
-      "ultimo_fetch": "2026-12-29T12:40:35.318807Z"
+      "ultimo_fetch": "2026-12-29T16:50:33.367693Z"
     }
   }
 }

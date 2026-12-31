@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-31T07:50:28.156948Z",
+  "actualizado": "2026-12-31T08:00:30.920815Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
       "destino": "Santos, Brazil",
-      "velocidad_nudos": 14.6,
+      "velocidad_nudos": 0.8,
       "eta": "2026-12-31T09:00:00Z",
       "calado_m": 7.8,
       "nav_status": "Under way using engine",
@@ -13,7 +13,7 @@
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2026-12-31T03:50:35.196246Z"
+      "ultimo_fetch": "2026-12-31T08:00:30.920815Z"
     },
     "9168635": {
       "estado": "en_route",

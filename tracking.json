@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T01:20:34.518796Z",
+  "actualizado": "2026-12-31T01:30:29.041570Z",
   "barcos": {
     "9459539": {
       "estado": "en_route",
@@ -32,7 +32,7 @@
     "9143219": {
       "estado": "en_route",
       "destino": "Santos, Brazil",
-      "velocidad_nudos": 14.6,
+      "velocidad_nudos": 12.9,
       "eta": "2026-12-31T04:00:00Z",
       "calado_m": 10.5,
       "nav_status": "Under way using engine",
@@ -41,7 +41,7 @@
       "error": null,
       "imo": "9143219",
       "nombre": "BOW CECIL",
-      "ultimo_fetch": "2026-12-30T21:20:35.209536Z"
+      "ultimo_fetch": "2026-12-31T01:30:29.041570Z"
     }
   }
 }

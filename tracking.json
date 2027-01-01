@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T01:50:27.495165Z",
+  "actualizado": "2027-01-01T02:00:31.899521Z",
   "barcos": {
     "9459539": {
       "estado": "en_puerto",
@@ -31,7 +31,7 @@
     "9143219": {
       "estado": "en_puerto",
       "puerto_actual": "Santos, Brazil",
-      "arribo": "2026-12-31T20:23:00Z",
+      "arribo": "2027-12-31T20:23:00Z",
       "calado_m": 10.7,
       "nav_status": "Moored",
       "zona": "South America East Coast",
@@ -39,7 +39,7 @@
       "error": null,
       "imo": "9143219",
       "nombre": "BOW CECIL",
-      "ultimo_fetch": "2026-12-31T21:50:33.684599Z"
+      "ultimo_fetch": "2027-01-01T02:00:31.899521Z"
     }
   }
 }

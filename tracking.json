@@ -1,18 +1,18 @@
 {
-  "actualizado": "2027-01-01T17:00:29.784203Z",
+  "actualizado": "2027-01-01T17:10:26.923971Z",
   "barcos": {
     "9459539": {
       "estado": "en_puerto",
-      "puerto_actual": "Santos Anch., Brazil",
-      "arribo": "2027-12-31T16:22:00Z",
+      "puerto_actual": "Santos, Brazil",
+      "arribo": "2027-01-01T16:27:00Z",
       "calado_m": 7.8,
-      "nav_status": "At anchor",
+      "nav_status": "Moored",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9459539",
       "nombre": "STOLT OCELOT",
-      "ultimo_fetch": "2027-01-01T12:30:30.197187Z"
+      "ultimo_fetch": "2027-01-01T17:10:26.923971Z"
     },
     "9168635": {
       "estado": "en_puerto",

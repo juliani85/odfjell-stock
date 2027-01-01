@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T05:20:43.040115Z",
+  "actualizado": "2027-01-01T05:30:33.621983Z",
   "barcos": {
     "9459539": {
       "estado": "en_puerto",
@@ -17,7 +17,7 @@
     "9168635": {
       "estado": "en_route",
       "destino": "Bahia Blanca, Argentina",
-      "velocidad_nudos": 13.5,
+      "velocidad_nudos": 13.0,
       "eta": "2027-01-01T11:00:00Z",
       "calado_m": 7.9,
       "nav_status": "Under way using engine",
@@ -26,7 +26,7 @@
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2027-01-01T01:30:28.014223Z"
+      "ultimo_fetch": "2027-01-01T05:30:33.621983Z"
     },
     "9143219": {
       "estado": "en_puerto",

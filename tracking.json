@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-02T05:50:28.845939Z",
+  "actualizado": "2027-01-02T06:00:29.975238Z",
   "barcos": {
     "9459539": {
       "estado": "en_puerto",
@@ -18,14 +18,14 @@
       "estado": "en_puerto",
       "puerto_actual": "Bahia Blanca Anch., Argentina",
       "arribo": "2027-01-01T07:54:00Z",
-      "calado_m": 6.9,
+      "calado_m": 6.8,
       "nav_status": "At anchor",
       "zona": "South America East Coast",
       "fuente": "vesselfinder",
       "error": null,
       "imo": "9168635",
       "nombre": "BOW FORTUNE",
-      "ultimo_fetch": "2027-01-02T01:50:43.109613Z"
+      "ultimo_fetch": "2027-01-02T06:00:29.975238Z"
     },
     "9143219": {
       "estado": "en_puerto",
